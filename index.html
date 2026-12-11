@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Otimizado -->
+  <title>Ezequiel Teixeira Cruz — Cloud & AI Solutions Architect | Embaixador Google 2026</title>
+  <meta name="description" content="Portfólio de Ezequiel Teixeira Cruz — Arquiteto de Soluções Cloud & IA, Sistemas Distribuídos, DevOps (IFMT) e Embaixador Estudantil Google 2026.">
+  <meta name="keywords" content="Ezequiel Teixeira Cruz, Cloud & AI Solutions Architect, Distributed Systems, DevOps Engineering, Google Gemini Student Ambassador 2026, IFMT, Azure Databricks, Confluent Kafka, MongoDB, Multi-Agentes, RAG">
+  <meta name="author" content="Ezequiel Teixeira Cruz">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ezequiel Teixeira Cruz — Cloud & AI Solutions Architect">
+  <meta property="og:description" content="Portfólio de Ezequiel Teixeira Cruz — Arquiteto de Soluções Cloud & IA, Sistemas Distribuídos, DevOps (IFMT) e Embaixador Estudantil Google 2026.">
+  <meta property="og:site_name" content="Ezequiel Teixeira Cruz - Portfolio">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            darkbg: '#0B0F19',
+            darkcard: '#111827',
+            gemini: {
+              blue: '#4285F4',
+              cyan: '#06B6D4',
+              purple: '#9B72CB',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0F19;
+      color: #E2E8F0;
+    }
+    .gemini-text-gradient {
+      background: linear-gradient(135deg, #60A5FA 0%, #38BDF8 40%, #A855F7 85%, #C084FC 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gemini-border-glow {
+      position: relative;
+    }
+    .gemini-border-glow::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(66, 133, 244, 0.55), rgba(56, 189, 248, 0.35), rgba(168, 85, 247, 0.55));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1F2937;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #374151;
+    }
+  </style>
+</head>
+<body class="bg-[#0B0F19] text-slate-200 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden">
+
+  <!-- Luzes Ambientais Sutis de Fundo -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="absolute -top-36 -left-36 w-[28rem] h-[28rem] bg-blue-600/15 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/3 -right-36 w-[30rem] h-[30rem] bg-purple-600/12 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/3 w-[26rem] h-[26rem] bg-cyan-500/10 rounded-full blur-3xl"></div>
+  </div>
+
+  <!-- BARRA DE NAVEGAÇÃO FIXA (STICKY NAVBAR) -->
+  <header class="sticky top-0 inset-x-0 z-40 bg-[#0B0F19]/85 backdrop-blur-xl border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Marca / Identidade -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 via-cyan-400 to-purple-600 p-[1.5px] shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-[#0B0F19] rounded-[10px] flex items-center justify-center">
+              <span class="font-mono font-bold text-sm tracking-tighter gemini-text-gradient">ETC</span>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-bold text-white text-sm sm:text-base tracking-tight group-hover:text-sky-400 transition-colors">Ezequiel Teixeira Cruz</span>
+            <span class="text-[11px] font-mono text-slate-400 hidden sm:block">Cloud & AI Solutions Architect</span>
+          </div>
+        </a>
+
+        <!-- Links Desktop -->
+        <nav aria-label="Navegação Principal" class="hidden md:flex items-center gap-1 lg:gap-2">
+          <a href="#inicio" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-[#111827] transition-all">Início</a>
+          <a href="#embaixador-google" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-[#111827] transition-all flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
+            Embaixador Google
+          </a>
+          <a href="#projetos" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-[#111827] transition-all">Projetos & Cases</a>
+          <a href="#formacao" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-[#111827] transition-all">Formação & Certificações</a>
+          <a href="#contato" class="ml-2 px-4 py-2 rounded-xl text-sm font-semibold bg-gradient-to-r from-blue-600 via-sky-500 to-purple-600 text-white hover:opacity-95 shadow-md shadow-blue-600/20 transition-all">Contato</a>
+        </nav>
+
+        <!-- Botão Menu Mobile -->
+        <button id="mobile-menu-btn" type="button" aria-label="Alternar menu de navegação" aria-expanded="false" class="md:hidden p-2.5 rounded-xl bg-[#111827] border border-slate-800 text-slate-300 hover:text-white focus:outline-none">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#111827]/95 backdrop-blur-xl border-b border-slate-800 px-4 pt-2 pb-5 space-y-1.5">
+      <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Início</a>
+      <a href="#embaixador-google" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-sky-300 hover:bg-slate-800">Embaixador Google</a>
+      <a href="#projetos" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Projetos & Cases</a>
+      <a href="#formacao" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800">Formação & Certificações</a>
+      <a href="#contato" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-center bg-gradient-to-r from-blue-600 to-purple-600 text-white mt-2">Contato</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="relative pt-14 pb-20 md:pt-24 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="max-w-4xl space-y-6">
+        <!-- Badge de Status -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#111827] border border-slate-700/80 shadow-lg gemini-border-glow">
+          <svg class="w-4 h-4 text-sky-400 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+          <span class="text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+            Google Gemini Student Ambassador 2026 <span class="text-purple-400 mx-1">•</span> <span class="text-sky-300">Expert de Comunidade (IFMT)</span>
+          </span>
+        </div>
+
+        <!-- Título Principal (H1) -->
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+          Ezequiel Teixeira Cruz — <span class="gemini-text-gradient">Cloud & AI Solutions Architect</span>
+        </h1>
+
+        <!-- Subtítulo e Proposta de Valor -->
+        <p class="text-lg sm:text-xl md:text-2xl font-normal text-slate-300 leading-relaxed max-w-3xl">
+          +15 anos arquitetando sistemas distribuídos de missão crítica, modernização cloud/big data em hiperescala e engenharia de IA aplicada.
+        </p>
+
+        <!-- Botões de Ação -->
+        <div class="pt-2 flex flex-wrap items-center gap-3.5">
+          <a href="https://linkedin.com/in/ezequiel-teixeira-cruz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-sky-500 to-purple-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-blue-600/25 hover:opacity-95 hover:-translate-y-0.5 transition-all">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            LinkedIn
+          </a>
+
+          <a href="https://github.com/Ezequiel-Cruz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#111827] hover:bg-slate-800 border border-slate-700 hover:border-purple-500/60 text-white font-semibold text-sm sm:text-base transition-all">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <button type="button" id="open-contact-modal-btn" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#111827] hover:bg-slate-800 border border-slate-700 hover:border-sky-400/60 text-sky-300 hover:text-white font-semibold text-sm sm:text-base transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            Contato & E-mail
+          </button>
+        </div>
+      </div>
+
+      <!-- Métricas de Impacto em Cards Sutis -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mt-14">
+        <div class="rounded-2xl bg-[#111827]/90 border border-slate-800/90 p-5 sm:p-6 hover:border-blue-500/40 transition-colors">
+          <div class="text-2xl sm:text-3xl font-extrabold text-blue-400 font-mono">+15 Anos</div>
+          <div class="text-sm font-medium text-slate-300 mt-1">de Experiência</div>
+          <div class="text-xs text-slate-500 mt-1">Arquitetura de Software & Cloud</div>
+        </div>
+
+        <div class="rounded-2xl bg-[#111827]/90 border border-slate-800/90 p-5 sm:p-6 hover:border-cyan-500/40 transition-colors">
+          <div class="text-2xl sm:text-3xl font-extrabold text-cyan-400 font-mono">25 Bi</div>
+          <div class="text-sm font-medium text-slate-300 mt-1">Registros/Mês Migrados</div>
+          <div class="text-xs text-slate-500 mt-1">95%+ ganho de eficiência batch</div>
+        </div>
+
+        <div class="rounded-2xl bg-[#111827]/90 border border-slate-800/90 p-5 sm:p-6 hover:border-purple-500/40 transition-colors">
+          <div class="text-2xl sm:text-3xl font-extrabold text-purple-400 font-mono">~30 Devs</div>
+          <div class="text-sm font-medium text-slate-300 mt-1">Mentorados Tecnicamente</div>
+          <div class="text-xs text-slate-500 mt-1">Liderança & Boas Práticas</div>
+        </div>
+
+        <div class="rounded-2xl bg-[#111827]/90 border border-slate-800/90 p-5 sm:p-6 hover:border-sky-500/40 transition-colors gemini-border-glow">
+          <div class="text-2xl sm:text-3xl font-extrabold gemini-text-gradient font-mono">Expert</div>
+          <div class="text-sm font-medium text-slate-300 mt-1">de Comunidade Google</div>
+          <div class="text-xs text-slate-500 mt-1">Embaixador Estudantil • IFMT</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TRAJETÓRIA COMO EMBAIXADOR ESTUDANTIL GOOGLE 2026 (IFMT) -->
+    <section id="embaixador-google" class="py-20 px-4 sm:px-6 lg:px-8 border-y border-slate-800/80 bg-[#111827]/40">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-sky-300 font-mono text-xs uppercase tracking-wider mb-3">
+              Google Gemini Student Ambassadors • IFMT
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              Trajetória como <span class="gemini-text-gradient">Embaixador Estudantil Google 2026</span>
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+              Representando o Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT) no nível <strong class="text-slate-200">Expert de Comunidade</strong>, conectando Inteligência Artificial Generativa, método científico e produtividade acadêmica.
+            </p>
+          </div>
+          <div class="shrink-0">
+            <div class="px-5 py-3 rounded-2xl bg-[#111827] border border-slate-700/80 flex items-center gap-3 gemini-border-glow">
+              <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-cyan-500 to-purple-600 flex items-center justify-center text-white">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-mono text-slate-400">Reconhecimento Oficial</div>
+                <div class="text-sm font-bold text-white">Expert de Comunidade • IFMT</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Pilar 1 -->
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-7 hover:border-blue-500/50 transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400 mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2.5">Grupos de Estudo & Mentorias</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Liderança de encontros práticos sobre <strong class="text-slate-200">Google Gemini</strong>, <strong class="text-slate-200">Gemini Live</strong> e <strong class="text-slate-200">Google NotebookLM</strong>, capacitando colegas de pós-graduação e entusiastas de tecnologia no uso estruturado e ético da IA.
+            </p>
+          </article>
+
+          <!-- Pilar 2 -->
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-7 hover:border-cyan-500/50 transition-all gemini-border-glow">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2.5">Plano de Voo: Pesquisa com IA</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Idealização do projeto <em class="text-sky-300 not-italic font-medium">"Plano de Voo: Arquitetura de Pesquisa e Produtividade Acadêmica com IA"</em>, integrando síntese de artigos científicos e Técnica Feynman para pós-graduandos em Engenharia DevOps no IFMT.
+            </p>
+          </article>
+
+          <!-- Pilar 3 -->
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-7 hover:border-purple-500/50 transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2.5">Disseminação & Engenharia de Prompts</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Criação de trilhas de aprendizado ativo, cartões de embarque interativos e produção técnica conectando arquitetura de software empresarial às ferramentas do ecossistema Google AI.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJETOS & CASES ARQUITETURAIS -->
+    <section id="projetos" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-sky-400">Engenharia & Impacto Mensurável</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mt-2">
+            Projetos & <span class="gemini-text-gradient">Cases Arquiteturais</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+            Filtre por domínio técnico ou clique em qualquer card para abrir o detalhamento completo (Problema, Arquitetura/Solução, Stack e Resultados).
+          </p>
+        </div>
+
+        <!-- Filtros Funcionais -->
+        <div id="project-filters" role="tablist" aria-label="Filtrar projetos por categoria" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="Todos" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-blue-600 via-sky-500 to-purple-600 text-white shadow-md shadow-blue-600/20 transition-all">
+            Todos
+          </button>
+          <button type="button" data-filter="Cloud & Big Data" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-[#111827] border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition-all">
+            Cloud & Big Data
+          </button>
+          <button type="button" data-filter="IA & Multi-Agentes" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-[#111827] border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition-all">
+            IA & Multi-Agentes
+          </button>
+          <button type="button" data-filter="Sistemas Distribuídos" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-[#111827] border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition-all">
+            Sistemas Distribuídos
+          </button>
+          <button type="button" data-filter="Comunidade & Educação" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-[#111827] border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition-all">
+            Comunidade & Educação
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de Cards -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards injetados via JS -->
+      </div>
+    </section>
+
+    <!-- 4. FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES (ABAS INTERATIVAS) -->
+    <section id="formacao" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-slate-800/80 bg-[#111827]/40">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-xs font-mono uppercase tracking-wider text-purple-400">Credenciais & Educação Continuada</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mt-2">
+            Formação Acadêmica & <span class="gemini-text-gradient">Certificações</span>
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            Alterne entre as abas abaixo para explorar a trajetória acadêmica multidisciplinar e as certificações oficiais em Cloud, Dados e IA.
+          </p>
+        </div>
+
+        <!-- Controles das Abas -->
+        <div class="flex justify-center mb-10">
+          <div role="tablist" aria-label="Abas de Formação e Certificações" class="inline-flex p-1.5 rounded-2xl bg-[#0B0F19] border border-slate-800 gap-1.5">
+            <button type="button" role="tab" aria-selected="true" data-tab="academico" class="edu-tab-btn active px-5 sm:px-7 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-gradient-to-r from-blue-600/90 to-purple-600/90 text-white shadow transition-all">
+              Formação Acadêmica (6)
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-tab="certificacoes" class="edu-tab-btn px-5 sm:px-7 py-3 rounded-xl text-xs sm:text-sm font-medium text-slate-400 hover:text-white transition-all">
+              Certificações & Badges
+            </button>
+          </div>
+        </div>
+
+        <!-- Painel 1: Formação Acadêmica -->
+        <div id="panel-academico" role="tabpanel" class="edu-panel grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="rounded-3xl bg-[#111827] border border-sky-500/40 p-6 gemini-border-glow">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-300 font-mono text-xs font-semibold">IFMT</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 font-mono text-xs">Em andamento</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Pós-Graduação em Engenharia DevOps</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT)</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-300 font-mono text-xs font-semibold">IFMT</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-xs">2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Pós-Graduação em Redes de Computadores e Sistemas Distribuídos</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT)</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-purple-500/15 text-purple-300 font-mono text-xs font-semibold">FADYC</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-xs">2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Pós-Graduação em Inteligência Artificial</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Faculdade Dynamus de Campinas (FADYC)</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-cyan-500/15 text-cyan-300 font-mono text-xs font-semibold">Estácio</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono text-xs">Concluída</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Pós-Graduação em Engenharia de Software</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Universidade Estácio de Sá</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-300 font-mono text-xs font-semibold">FAETEC-RJ</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono text-xs">Graduação</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Graduação em Análise de Sistemas de Informação</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Fundação de Apoio à Escola Técnica do Estado do Rio de Janeiro (FAETEC-RJ)</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-purple-500/15 text-purple-300 font-mono text-xs font-semibold">UCB</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-xs">2026</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Licenciatura em Música</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Universidade Castelo Branco (UCB) — Didática e comunicação aplicada à liderança técnica.</p>
+          </article>
+        </div>
+
+        <!-- Painel 2: Certificações & Badges -->
+        <div id="panel-certificacoes" role="tabpanel" class="edu-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="rounded-3xl bg-[#111827] border border-sky-500/40 p-6 gemini-border-glow">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-300 font-mono text-xs font-semibold">Google • 2026</span>
+              <span class="font-mono text-xs text-purple-300">Expert</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Embaixador Estudantil Google 2026</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Nível Expert de Comunidade (IFMT) — Liderança em IA Generativa com Gemini e NotebookLM.</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-blue-500/15 text-blue-300 font-mono text-xs font-semibold">Microsoft Certified</span>
+              <span class="font-mono text-xs text-slate-400">AZ-900</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Microsoft Azure Fundamentals (AZ-900)</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Arquitetura cloud, computação distribuída, redes virtuais, segurança e governança no Azure.</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-cyan-500/15 text-cyan-300 font-mono text-xs font-semibold">Microsoft Certified</span>
+              <span class="font-mono text-xs text-slate-400">DP-900</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Microsoft Azure Data Fundamentals (DP-900)</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Engenharia de dados relacionais e não-relacionais, pipelines analíticos e Big Data na nuvem.</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-purple-500/15 text-purple-300 font-mono text-xs font-semibold">Microsoft Certified</span>
+              <span class="font-mono text-xs text-slate-400">AI-900</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Microsoft Azure AI Fundamentals (AI-900)</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Fundamentos de Machine Learning, Processamento de Linguagem Natural e IA Generativa.</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 font-mono text-xs font-semibold">MongoDB Build & Learn</span>
+              <span class="font-mono text-xs text-slate-400">Badge</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">MongoDB Overview: Core Concepts and Architecture</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Modelagem orientada a documentos, replicação, sharding e alta disponibilidade em escala.</p>
+          </article>
+
+          <article class="rounded-3xl bg-[#111827] border border-slate-800 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 font-mono text-xs font-semibold">MongoDB Build & Learn</span>
+              <span class="font-mono text-xs text-slate-400">Agentic AI</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Applications using MongoDB & Agentic Coding Tools</h3>
+            <p class="text-sm text-slate-400 mt-1.5">Construção de aplicações modernas integrando bancos vetoriais/documentais e agentes autônomos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SEÇÃO DE CONTATO -->
+    <section id="contato" class="py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+      <div class="rounded-3xl bg-[#111827] border border-slate-800 p-8 sm:p-12 text-center shadow-2xl gemini-border-glow">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 font-mono text-xs uppercase tracking-wider mb-4">
+          Conexão & Colaboração
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          Vamos Conversar sobre <span class="gemini-text-gradient">Cloud, IA & Sistemas Distribuídos</span>
+        </h2>
+        <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
+          Disponível para conexões profissionais, trocas sobre arquitetura em hiperescala, pipelines Multi-Agente/RAG e iniciativas acadêmicas com Google Gemini.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <a href="https://linkedin.com/in/ezequiel-teixeira-cruz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-sky-500 to-purple-600 text-white font-semibold text-sm sm:text-base shadow-lg shadow-blue-600/20 hover:opacity-95 transition-all">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            LinkedIn
+          </a>
+
+          <a href="https://github.com/Ezequiel-Cruz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#0B0F19] border border-slate-700 hover:border-purple-500/60 text-white font-semibold text-sm sm:text-base transition-all">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <button type="button" id="open-contact-modal-footer-btn" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-[#0B0F19] border border-slate-700 hover:border-sky-400/60 text-sky-300 hover:text-white font-semibold text-sm sm:text-base transition-all">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+            </svg>
+            Abrir Contato / Copiar E-mail
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ SEMÂNTICO -->
+  <footer class="border-t border-slate-800/80 bg-[#0B0F19] py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="font-bold text-white text-base">Ezequiel Teixeira Cruz</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1">
+            Cloud & AI Solutions Architect • Embaixador Estudantil Google 2026 (Expert de Comunidade — IFMT)
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://linkedin.com/in/ezequiel-teixeira-cruz" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#111827] border border-slate-800 hover:border-blue-500/50 text-xs font-medium text-slate-300 hover:text-white transition-colors">
+            LinkedIn
+          </a>
+          <a href="https://github.com/Ezequiel-Cruz" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#111827] border border-slate-800 hover:border-purple-500/50 text-xs font-medium text-slate-300 hover:text-white transition-colors">
+            GitHub
+          </a>
+          <a href="#inicio" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-sky-300 hover:text-white transition-colors">
+            <span>Voltar ao topo</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Palavras-chave de especialidade -->
+      <div class="pt-6 border-t border-slate-800/60 flex flex-wrap gap-2">
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Cloud & AI Solutions Architecture</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Distributed Systems</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">DevOps Engineering (IFMT)</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Azure Databricks</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Confluent Kafka</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">MongoDB Atlas</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Multi-Agent & RAG</span>
+        <span class="px-2.5 py-1 rounded-lg bg-[#111827] text-[11px] font-mono text-slate-400">Google Gemini & NotebookLM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DETALHADO DE PROJETO / CASE -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0B0F19]/85 backdrop-blur-md">
+    <div class="relative w-full max-w-2xl rounded-3xl bg-[#111827] border border-slate-700 p-6 sm:p-8 shadow-2xl gemini-border-glow max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-800">
+        <div>
+          <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 font-mono text-xs font-semibold mb-2"></span>
+          <h3 id="modal-title" class="text-xl sm:text-2xl font-bold text-white leading-snug"></h3>
+        </div>
+        <button type="button" id="close-project-modal-btn" aria-label="Fechar modal de projeto" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-4 text-sm sm:text-base">
+        <div class="p-4 rounded-2xl bg-[#0B0F19] border border-slate-800">
+          <h4 class="text-xs font-mono uppercase tracking-wider text-purple-400 mb-1.5">1. Problema & Contexto</h4>
+          <p id="modal-problem" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-[#0B0F19] border border-slate-800">
+          <h4 class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-1.5">2. Arquitetura & Solução</h4>
+          <p id="modal-solution" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-[#0B0F19] border border-slate-800">
+          <h4 class="text-xs font-mono uppercase tracking-wider text-cyan-400 mb-1.5">3. Resultados & Impacto</h4>
+          <p id="modal-impact" class="text-slate-200 text-sm font-medium leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">4. Stack Tecnológica</h4>
+          <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-800 flex justify-end">
+        <button type="button" id="close-project-modal-footer" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-sm transition-colors">
+          Fechar Detalhes
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE CONTATO & CÓPIA DE E-MAIL -->
+  <div id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0B0F19]/85 backdrop-blur-md">
+    <div class="relative w-full max-w-md rounded-3xl bg-[#111827] border border-slate-700 p-6 sm:p-7 shadow-2xl gemini-border-glow">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-800">
+        <div>
+          <span class="text-xs font-mono text-sky-400 uppercase tracking-wider">Contato Direto</span>
+          <h3 id="contact-modal-title" class="text-xl font-bold text-white mt-0.5">Ezequiel Teixeira Cruz</h3>
+        </div>
+        <button type="button" id="close-contact-modal-btn" aria-label="Fechar janela de contato" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-4">
+        <p class="text-sm text-slate-400">
+          Escolha um canal direto para falar sobre arquitetura cloud, sistemas distribuídos, IA aplicada ou grupos de estudo:
+        </p>
+
+        <div class="p-3.5 rounded-2xl bg-[#0B0F19] border border-slate-800 flex items-center justify-between gap-3">
+          <div class="truncate">
+            <div class="text-[11px] font-mono text-slate-500">E-mail Profissional</div>
+            <div id="email-display" class="text-sm font-mono text-slate-200 truncate">ezequiel.teixeira.cruz@gmail.com</div>
+          </div>
+          <button type="button" id="copy-email-action" class="shrink-0 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors">
+            Copiar E-mail
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <a href="https://linkedin.com/in/ezequiel-teixeira-cruz" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#0B0F19] border border-slate-700 hover:border-blue-500 text-sm font-semibold text-white transition-colors">
+            LinkedIn
+          </a>
+          <a href="https://github.com/Ezequiel-Cruz" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#0B0F19] border border-slate-700 hover:border-purple-500 text-sm font-semibold text-white transition-colors">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT PURO -->
+  <script>
+    // Dados dos 6 Cases Arquiteturais e Projetos
+    const casesData = [
+      {
+        id: 1,
+        category: "Cloud & Big Data",
+        title: "Modernização Hyper-Scale: Mainframe para Azure Databricks",
+        shortDesc: "Migração de fluxo batch mensal de 25 bilhões de registros de ambiente mainframe legado para processamento distribuído em nuvem com governança.",
+        problem: "Fluxos batch críticos processando 25 bilhões de registros mensais em mainframe apresentavam janelas de execução de 5 a 10 dias, alto custo computacional e baixa flexibilidade analítica.",
+        solution: "Redesenho arquitetural completo para processamento distribuído no Azure Databricks utilizando Apache Spark e Delta Lake, com pipelines particionados, auditoria e governança unificada de dados.",
+        impact: "Redução do tempo de processamento mensal de 5–10 dias para apenas 2–4 horas (ganho superior a 95% de eficiência operacional) com rastreabilidade integral.",
+        stack: ["Azure Databricks", "Apache Spark", "Delta Lake", "Mainframe Modernization", "Data Governance", "Python/SQL"]
+      },
+      {
+        id: 2,
+        category: "IA & Multi-Agentes",
+        title: "Arquitetura Multi-Agente & RAG Self-Hosted",
+        shortDesc: "Orquestração de agentes autônomos e pipelines de recuperação aumentada por geração (RAG) em infraestrutura Linux dedicada e conteinerizada.",
+        problem: "Necessidade de executar fluxos complexos de pesquisa, indexação semântica e automação inteligente com controle total sobre privacidade de dados, modelos locais e custos de inferência.",
+        solution: "Implantação de stack self-hosted via Docker Compose em servidores Ubuntu e RHEL 10 orquestrando múltiplos agentes (CrewAI, LlamaIndex, LangChain), inferência local com Ollama, Open WebUI e banco vetorial pgvector.",
+        impact: "Execução autônoma de workflows multi-agente com soberania total de dados, baixa latência na busca semântica e modularidade para troca rápida de LLMs.",
+        stack: ["CrewAI", "LlamaIndex", "LangChain", "Ollama", "Open WebUI", "pgvector", "Docker Compose", "Ubuntu / RHEL 10"]
+      },
+      {
+        id: 3,
+        category: "Sistemas Distribuídos",
+        title: "Pipeline Orientado a Eventos & Ingestão Assíncrona",
+        shortDesc: "Arquitetura event-driven resiliente para consumo, enriquecimento e persistência de dados cadastrais públicos (API IBGE/CNAE) em alta escala.",
+        problem: "Integrações síncronas com APIs externas (IBGE/CNAE) sofriam com gargalos de vazão, indisponibilidades intermitentes e acoplamento entre serviços consumidores.",
+        solution: "Desenvolvimento de pipeline assíncrono orientado a eventos em Java 17/21 utilizando tópicos particionados no Confluent Kafka para desacoplamento e persistência flexível no MongoDB Atlas.",
+        impact: "Alta resiliência a falhas externas, controle preciso de backpressure, reprocessamento seguro e disponibilidade contínua dos dados hidratados.",
+        stack: ["Java 17/21", "Confluent Kafka", "MongoDB Atlas", "Event-Driven Architecture", "API IBGE/CNAE", "REST APIs"]
+      },
+      {
+        id: 4,
+        category: "Sistemas Distribuídos",
+        title: "Plataformas Críticas de Prevenção a Fraudes & PLD/FT",
+        shortDesc: "Arquitetura e evolução de ecossistemas bancários de missão crítica (SAFER, PLDFT, FÊNIX) em ambientes híbridos e multi-cloud.",
+        problem: "Exigência rigorosa de baixa latência, alta disponibilidade e conformidade regulatória na análise e prevenção a fraudes financeiras e lavagem de dinheiro (PLD/FT).",
+        solution: "Estruturação de microsserviços desacoplados baseados em Arquitetura Hexagonal e MVC, gerenciamento centralizado de APIs (APIM) e orquestração em ambientes híbridos Azure, AWS e OpenShift (OCP).",
+        impact: "Operação contínua de plataformas críticas de segurança financeira com escalabilidade elástica, isolamento de domínio e rápida evolução regulatória.",
+        stack: ["SAFER / PLDFT / FÊNIX", "Arquitetura Hexagonal", "APIM", "Azure", "AWS", "OpenShift (OCP)", "Microsserviços"]
+      },
+      {
+        id: 5,
+        category: "Comunidade & Educação",
+        title: "Plano de Voo: Arquitetura de Pesquisa com Google Gemini & NotebookLM",
+        shortDesc: "Metodologia de estudo ativo e organização científica desenvolvida para pós-graduandos do IFMT no programa Embaixadores Estudantis Google.",
+        problem: "Estudantes de pós-graduação enfrentam sobrecarga de artigos científicos e documentações técnicas sem um fluxo estruturado de síntese e validação ativa do aprendizado.",
+        solution: "Criação de um roteiro prático combinando Google NotebookLM para curadoria e cruzamento de fontes verificadas com Google Gemini e Gemini Live aplicando a Técnica Feynman.",
+        impact: "Aceleração da revisão bibliográfica, retenção ativa de conceitos complexos de Engenharia DevOps e engajamento comunitário no IFMT.",
+        stack: ["Google Gemini", "NotebookLM", "Gemini Live", "Técnica Feynman", "IFMT", "Embaixadores Google 2026"]
+      },
+      {
+        id: 6,
+        category: "Comunidade & Educação",
+        title: "Observabilidade & IoT Edge / Monitoramento Distribuído",
+        shortDesc: "Stack unificada de telemetria, métricas em tempo real e análise centralizada de logs para ambientes distribuídos e dispositivos de borda.",
+        problem: "Falta de visibilidade unificada sobre saúde de serviços distribuídos, latência de pipelines e eventos de borda dificultava o diagnóstico proativo de incidentes.",
+        solution: "Implementação de arquitetura de observabilidade conteinerizada com Docker, coleta de métricas de séries temporais via Prometheus, dashboards operacionais no Grafana e indexação de logs com Elastic Stack.",
+        impact: "Detecção antecipada de anomalias, redução expressiva no tempo médio de diagnóstico (MTTD) e visibilidade ponta a ponta da infraestrutura.",
+        stack: ["Prometheus", "Grafana", "Elastic Stack", "Docker", "IoT Edge", "Observability", "Linux"]
+      }
+    ];
+
+    const projectsGrid = document.getElementById('projects-grid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectModal = document.getElementById('project-modal');
+    const closeProjectModalBtn = document.getElementById('close-project-modal-btn');
+    const closeProjectModalFooter = document.getElementById('close-project-modal-footer');
+
+    // Renderiza os cards filtrados
+    function renderCases(category = 'Todos') {
+      projectsGrid.innerHTML = '';
+      const list = category === 'Todos'
+        ? casesData
+        : casesData.filter(item => item.category === category);
+
+      list.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'group rounded-3xl bg-[#111827] border border-slate-800 hover:border-sky-500/50 p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 cursor-pointer shadow-lg';
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `Inspecionar case ${item.title}`);
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/25 text-sky-300 text-xs font-mono font-medium">
+                ${item.category}
+              </span>
+              <span class="text-slate-500 group-hover:text-sky-400 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-sky-300 transition-colors leading-snug">
+              ${item.title}
+            </h3>
+            <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+              ${item.shortDesc}
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800/80 flex flex-wrap gap-1.5">
+            ${item.stack.slice(0, 4).map(tech => `
+              <span class="px-2.5 py-1 rounded-lg bg-[#0B0F19] border border-slate-800 text-[11px] font-mono text-slate-300">${tech}</span>
+            `).join('')}
+            ${item.stack.length > 4 ? `<span class="px-2 py-1 rounded-lg bg-[#0B0F19] text-[11px] font-mono text-slate-500">+${item.stack.length - 4}</span>` : ''}
+          </div>
+        `;
+
+        card.addEventListener('click', () => openProjectModal(item));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openProjectModal(item);
+          }
+        });
+
+        projectsGrid.appendChild(card);
+      });
+    }
+
+    function openProjectModal(item) {
+      document.getElementById('modal-category').textContent = item.category;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-problem').textContent = item.problem;
+      document.getElementById('modal-solution').textContent = item.solution;
+      document.getElementById('modal-impact').textContent = item.impact;
+
+      const tagsEl = document.getElementById('modal-tags');
+      tagsEl.innerHTML = item.stack.map(tech => `
+        <span class="px-3 py-1.5 rounded-xl bg-[#0B0F19] border border-slate-700 text-xs font-mono text-sky-300">${tech}</span>
+      `).join('');
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    closeProjectModalBtn.addEventListener('click', closeProjectModal);
+    closeProjectModalFooter.addEventListener('click', closeProjectModal);
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    // Filtros de Projetos
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('active', 'bg-gradient-to-r', 'from-blue-600', 'via-sky-500', 'to-purple-600', 'text-white', 'shadow-md', 'shadow-blue-600/20', 'font-semibold');
+          b.classList.add('bg-[#111827]', 'border', 'border-slate-800', 'text-slate-300', 'font-medium');
+        });
+        btn.classList.add('active', 'bg-gradient-to-r', 'from-blue-600', 'via-sky-500', 'to-purple-600', 'text-white', 'shadow-md', 'shadow-blue-600/20', 'font-semibold');
+        btn.classList.remove('bg-[#111827]', 'border', 'border-slate-800', 'text-slate-300', 'font-medium');
+        renderCases(btn.dataset.filter);
+      });
+    });
+
+    // Abas Formação vs Certificações
+    const eduTabBtns = document.querySelectorAll('.edu-tab-btn');
+    const eduPanels = document.querySelectorAll('.edu-panel');
+
+    eduTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        eduTabBtns.forEach(b => {
+          b.classList.remove('active', 'bg-gradient-to-r', 'from-blue-600/90', 'to-purple-600/90', 'text-white', 'shadow', 'font-semibold');
+          b.classList.add('text-slate-400', 'font-medium');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active', 'bg-gradient-to-r', 'from-blue-600/90', 'to-purple-600/90', 'text-white', 'shadow', 'font-semibold');
+        btn.classList.remove('text-slate-400', 'font-medium');
+        btn.setAttribute('aria-selected', 'true');
+
+        const target = `panel-${btn.dataset.tab}`;
+        eduPanels.forEach(panel => {
+          panel.classList.toggle('hidden', panel.id !== target);
+        });
+      });
+    });
+
+    // Modal de Contato & Copiar E-mail
+    const contactModal = document.getElementById('contact-modal');
+    const openContactBtn = document.getElementById('open-contact-modal-btn');
+    const openContactFooterBtn = document.getElementById('open-contact-modal-footer-btn');
+    const closeContactBtn = document.getElementById('close-contact-modal-btn');
+    const copyEmailBtn = document.getElementById('copy-email-action');
+
+    function openContactModal() {
+      contactModal.classList.remove('hidden');
+      contactModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeContactModal() {
+      contactModal.classList.add('hidden');
+      contactModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    openContactBtn.addEventListener('click', openContactModal);
+    openContactFooterBtn.addEventListener('click', openContactModal);
+    closeContactBtn.addEventListener('click', closeContactModal);
+    contactModal.addEventListener('click', (e) => {
+      if (e.target === contactModal) closeContactModal();
+    });
+
+    copyEmailBtn.addEventListener('click', () => {
+      const emailText = document.getElementById('email-display').textContent;
+      const tempInput = document.createElement('input');
+      tempInput.value = emailText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        copyEmailBtn.textContent = 'Copiado!';
+        copyEmailBtn.classList.replace('bg-blue-600', 'bg-emerald-600');
+        setTimeout(() => {
+          copyEmailBtn.textContent = 'Copiar E-mail';
+          copyEmailBtn.classList.replace('bg-emerald-600', 'bg-blue-600');
+        }, 2200);
+      } catch (err) {
+        copyEmailBtn.textContent = 'Selecione acima';
+      }
+      document.body.removeChild(tempInput);
+    });
+
+    // Fechar modais com tecla Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!projectModal.classList.contains('hidden')) closeProjectModal();
+        if (!contactModal.classList.contains('hidden')) closeContactModal();
+      }
+    });
+
+    // Menu Mobile
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const willOpen = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(willOpen));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Inicializar grid
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCases('Todos');
+    });
+  </script>
+</body>
+</html>
